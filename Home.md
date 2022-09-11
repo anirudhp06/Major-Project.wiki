@@ -1,5 +1,5 @@
-Welcome to the Wiki of Hotel Reservation System!
-# Downloading the project
+# Welcome to the Wiki of Hotel Reservation System!
+## Downloading the project
 1. Download the project from [GitHub](https://github.com/anirudhp06/Major-Project/) as zip file.
 
 ![image](https://user-images.githubusercontent.com/71212295/189528874-142a4587-29d2-4d0b-b379-5f3de56777df.png)
