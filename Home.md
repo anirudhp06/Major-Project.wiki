@@ -82,4 +82,5 @@ Welcome to the Wiki of Hotel Reservation System!
 15. [Java AWT documentation](https://docs.oracle.com/javase/8/docs/api/java/awt/package-summary.html)
 16. [Java Event Handling](https://docs.oracle.com/javase/tutorial/uiswing/events/index.html)
 17. [Java Event Handling documentation](https://docs.oracle.com/javase/8/docs/api/java/awt/event/package-summary.html)
-## Thank you for reading this far, I hope you have a great day ahead.
+## Thank you.
+* Thank you for investing your time in reading this far, I hope you have a great day ahead.
