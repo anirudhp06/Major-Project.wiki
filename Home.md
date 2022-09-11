@@ -51,7 +51,7 @@
 ## Now you are good to go & use this project however you want.
 1. If this project or any of its code helped you in any way then please give it a star & please do mention from where you have obtained it.
 2. If you have found any issues and you have fixed it then please do create a pull request & I'll check on it and will be happy to merge it.
-3. If you have any suggestions or you want to add any feature then please do create an issue & I'll check on it and will be happy to merge it.
+3. If you have any suggestions or you want to add any feature then please do create an issue & I'll check on it and will be happy to work on it.
 4. If you have any doubts regarding the project or you want to know how a particular code works then please do create an issue & I'll try to help you out.
 
 ## Notes
